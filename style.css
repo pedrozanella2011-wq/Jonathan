@@ -73,8 +73,6 @@ h1 em, h2 em { color: var(--gold-dark); font-weight: 400; }
 .hero-image-note strong, .hero-image-note small { display: block; }
 .hero-image-note strong { font-family: var(--sans); font-size: 15px; font-weight: 700; }
 .hero-image-note small { color: var(--muted); font-size: 12px; }
-.image-index { position: absolute; top: 16px; left: 0; display: flex; align-items: center; gap: 7px; padding: 8px 11px; border-radius: 0 10px 10px 0; background: var(--cream); color: var(--ink); font-size: 11px; letter-spacing: 1px; }
-.image-index span { width: 25px; height: 1px; background: var(--gold); }
 .hero-bottom { display: flex; justify-content: space-between; margin-top: 36px; color: #d1c1a8; font-size: 11px; letter-spacing: 1.3px; }
 .proof-strip { padding: 24px 0; background: var(--black); color: white; }
 .proof-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 10px; }
@@ -83,7 +81,8 @@ h1 em, h2 em { color: var(--gold-dark); font-weight: 400; }
 .proof-number { color: var(--gold); font-family: var(--serif); font-size: 32px; line-height: 1; white-space: nowrap; }
 .proof-number > span { font-size: 20px; }
 .proof-star { margin-left: 3px; font-family: var(--sans); font-size: 16px !important; }
-.proof-icon { width: 34px; color: var(--gold); font-family: var(--serif); font-size: 30px; text-align: center; }
+.proof-icon { display: grid; width: 34px; place-items: center; color: var(--gold); font-family: var(--serif); font-size: 30px; text-align: center; }
+.proof-icon svg { width: 26px; height: 26px; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .section-heading { display: flex; flex-direction: column; gap: 15px; margin-bottom: 34px; }
 .section-heading .eyebrow { margin-bottom: 14px; }
 h2 { margin-bottom: 0; font-size: clamp(36px, 8vw, 52px); line-height: 1.15; }
@@ -238,6 +237,10 @@ h2 { margin-bottom: 0; font-size: clamp(36px, 8vw, 52px); line-height: 1.15; }
   .service-number { top: 28px; right: 28px; }
   .gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .review-card blockquote { min-height: 145px; }
+}
+
+@media (max-width: 380px) {
+  .hero-bottom { flex-direction: column; align-items: flex-start; gap: 4px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
